@@ -1,0 +1,15 @@
+# Requires Python >= 3.10 (google-genai does not support 3.9).
+# Versions below are pinned to the set this project is tested against.
+
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+sqlalchemy==2.0.36
+pydantic==2.13.4          # >=2.12.5 required by google-genai
+pydantic-settings==2.7.0
+google-genai==2.14.0
+python-dotenv==1.0.1
+pypdf==5.1.0
+
+# dev / test
+pytest==8.3.4
+httpx==0.28.1
